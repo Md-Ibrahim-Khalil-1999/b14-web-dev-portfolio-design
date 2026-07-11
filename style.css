@@ -287,7 +287,11 @@ footer form{
     padding: 20px;
 }
 
-footer form input{
+.footer-left p{
+    margin: 10px 0;
+}
+
+footer form input, footer form textarea{
     outline: none;
     border: none;
     background-color: white;
@@ -297,3 +301,9 @@ footer form input{
     width: 100%;
     margin-bottom: 8px;
 }
+
+.footer-icon-parent span{
+    color: orange;
+    font-size: 25px;
+}
+
